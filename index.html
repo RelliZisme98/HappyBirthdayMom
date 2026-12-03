@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#ffe4ec">
+  <title>Chúc Mừng Sinh Nhật Mẹ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Lớp tim rơi -->
+  <div id="hearts" aria-hidden="true"></div>
+
+  <!-- MÀN HÌNH 1: Hộp quà -->
+  <section id="intro" class="screen">
+    <div class="gift" aria-hidden="true">
+      <div class="gift-lid"></div>
+      <div class="gift-box"></div>
+    </div>
+    <p class="intro-text">Con có một món quà nhỏ<br>dành cho Mẹ</p>
+    <button id="openBtn" class="big-btn">Mẹ chạm vào đây nhé ♥</button>
+  </section>
+
+  <!-- MÀN HÌNH 2: Lời chúc + ảnh -->
+  <main id="main" class="hidden">
+    <section class="hero">
+      <h1 id="typeTitle" class="type-title"></h1>
+      <p id="typeMessage" class="type-message"></p>
+      <p id="scrollHint" class="scroll-hint">Mẹ vuốt xuống để xem ảnh nhé<br><span class="arrow">↓</span></p>
+    </section>
+
+    <section id="gallery" class="gallery"></section>
+
+    <section class="ending reveal">
+      <p class="ending-text" id="endingText"></p>
+      <p class="signature" id="signature"></p>
+      <button id="replayBtn" class="big-btn small">Xem lại từ đầu</button>
+    </section>
+  </main>
+
+  <!-- Nhạc nền: giai điệu Happy Birthday (music.mp3) -->
+  <audio id="bgMusic" src="music.mp3" loop preload="auto"></audio>
+  <button id="musicBtn" class="music-btn hidden" aria-label="Bật/tắt nhạc">🔊</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
