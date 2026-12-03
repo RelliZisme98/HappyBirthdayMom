@@ -24,3 +24,4 @@ sinh-nhat-me/
    - **Netlify Drop**: vào https://app.netlify.com/drop rồi kéo thả cả folder `sinh-nhat-me`.
    - Hoặc **Cloudflare Pages**: `npx wrangler pages deploy sinh-nhat-me --project-name=sinh-nhat-me`
 5. Gửi link qua Zalo/Messenger cho mẹ. Mẹ chỉ cần bấm link rồi chạm nút.
+# HappyBirthdayMom
